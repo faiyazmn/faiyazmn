@@ -1,24 +1,9 @@
-<!--
-**faiyazmn/faiyazmn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Mohammad Faiyaz
 
-Here are some ideas to get you started:
+Growth marketing manager at one of the largest automotive dealership groups, leading a team whose work spans 33+ locations. I work on customer data platforms, lifecycle, retention and loyalty, demand generation, and growth and measurement.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-## About Me:
-🔭 I've been playing with Claude Code use cases, and the possibilities are endless. <br>👥 I will be updating some of my agentic workspaces for the community.<br>💬 Ask me about marketing analytics, AI implementation in business, or content automation strategies.
+I also build AI agents for marketing teams: agents for paid media, reporting and audience modeling that work alongside the people on the team. I'll share some of that work here.
 
+Before this I co-founded Docdako (2018) and Adgo (2019), and co-founded Wavemark, which took first place in the RBC EPIC Founders Program in 2024. Master's in business data analytics from the University of Windsor.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/justbeingfaiyaz) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammadfaiyaz) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@justbeingfaiyaz) 
-
-## 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
+More at [mohammadfaiyaz.ca](https://www.mohammadfaiyaz.ca), or connect on [LinkedIn](https://linkedin.com/in/mohammadfaiyaz).
